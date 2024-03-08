@@ -1,1 +1,1 @@
-[Spotify Schema.pdf](https://github.com/ldevonn/spotify-group-project/files/14533200/Spotify.Schema.pdf)
+![](file:///C:/Users/antho/Downloads/Spotify%20Schema.pdf)
