@@ -10,7 +10,7 @@
 
 ## Home Page (User)
 * After I log in, I want to see all my playlists sorted by last played in a single component in a tile view displaying a clickable playlist image on the home page.
-* On the left side of the screen I should see a nav bar with links to "Home" button, "Search" button, "All Tracks", "All Artists", "Liked songs", and a link to each playlist I've created
+* On the left side of the screen I should see a nav bar with links to "Home" button, "Search" button, "All Tracks", "All Albums", "Liked songs", and a link to each playlist I've created
 * When using the search feature I want to be able to search by songs/artist/albums/playlist names in a single search
 
 ## Home Page (Artist)
