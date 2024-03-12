@@ -1,1 +1,1 @@
-![image](https://github.com/ldevonn/spotify-group-project/assets/105393737/7a1845f7-dd9d-4c3b-a8eb-0bd8b3fa9931)
+![image](https://github.com/ldevonn/spotify-group-project/assets/134103685/fc16eefb-535a-4a2d-9d21-62b96774f343)
